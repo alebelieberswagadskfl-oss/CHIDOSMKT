@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chido's Burgers × Aless.IA — Propuesta de Marketing Digital</title>
+<meta name="description" content="Propuesta de marketing digital para Chido's Burgers by Aless.IA">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%8D%94</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0A0A0B;
+    --ink-70:rgba(10,10,11,.7);
+    --ink-55:rgba(10,10,11,.55);
+    --ink-45:rgba(10,10,11,.45);
+    --ink-40:rgba(10,10,11,.40);
+    --ink-10:rgba(10,10,11,.10);
+    --ink-08:rgba(10,10,11,.08);
+    --ink-05:rgba(10,10,11,.05);
+    --white:#FFFFFF;
+    --paper:#FAFAF9;
+    --paper-2:#F5F4F2;
+    --orange-50:#FFF4EC;
+    --orange-100:#FFE4D1;
+    --orange-200:#FFC8A3;
+    --orange-300:#FFA466;
+    --orange-400:#FF8A3D;
+    --orange-500:#FF6A1A;
+    --orange-600:#F0530A;
+    --orange-700:#C4400A;
+    --radius-sm:12px;
+    --radius-md:16px;
+    --radius-lg:24px;
+    --radius-xl:32px;
+    --shadow-soft:0 1px 2px rgba(10,10,11,.04), 0 8px 24px -8px rgba(10,10,11,.10);
+    --shadow-lg:0 2px 8px rgba(10,10,11,.06), 0 24px 48px -16px rgba(10,10,11,.16);
+    --shadow-glow:0 0 0 1px rgba(255,106,26,.15), 0 20px 60px -12px rgba(255,106,26,.35);
+    --grad: linear-gradient(135deg,#FF8A3D 0%, #FF6A1A 55%, #E9440B 100%);
+    --grad-text: linear-gradient(100deg,#FF8A3D 0%, #FF6A1A 45%, #E23D0A 100%);
+    --ease: cubic-bezier(.22,.9,.34,1);
+    --pop: cubic-bezier(.34,1.56,.64,1);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.45;
+  }
+  img,svg{display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;margin:0;padding:0;}
+  button{font-family:inherit;cursor:pointer;}
+  section{scroll-margin-top:88px;}
+  ::selection{background:var(--orange-200);color:var(--ink);}
+
+  .wrap{max-width:1280px;margin:0 auto;padding:0 20px;}
+  .wrap-narrow{max-width:768px;margin:0 auto;padding:0 20px;}
+  .wrap-mid{max-width:960px;margin:0 auto;padding:0 20px;}
+
+  /* ---------- utility ---------- */
+  .center{text-align:center;}
+  .muted{color:var(--ink-55);}
+  .eyebrow{font-size:12.5px;font-weight:700;color:var(--orange-600);text-transform:uppercase;letter-spacing:.06em;}
+  .eyebrow-dark{font-size:12.5px;font-weight:700;color:var(--orange-400);text-transform:uppercase;letter-spacing:.06em;}
+  .h2{margin:12px 0 0;font-size:34px;line-height:1.15;font-weight:800;letter-spacing:-0.02em;color:var(--ink);}
+  .h2-white{margin:12px 0 0;font-size:34px;line-height:1.15;font-weight:800;letter-spacing:-0.02em;color:var(--white);}
+  .lead{margin:16px auto 0;color:var(--ink-55);font-size:16.5px;line-height:1.65;}
+  .lead-white{margin:16px auto 0;color:rgba(255,255,255,.55);font-size:16.5px;line-height:1.65;}
+  .grad-text{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .section{padding:112px 0;}
+  .section-tight{padding:96px 0;}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:var(--radius-sm);font-weight:600;font-size:15px;
+    padding:14px 26px;border:none;transition:transform .25s var(--pop), box-shadow .25s ease, filter .25s ease, background .25s ease, border-color .25s ease;
+    white-space:nowrap;
+  }
+  .btn:hover{transform:translateY(-2px) scale(1.015);}
+  .btn:active{transform:translateY(0) scale(.98);}
+  .btn-primary{background:var(--grad);color:var(--white);box-shadow:var(--shadow-soft);}
+  .btn-primary:hover{filter:brightness(1.06);}
+  .btn-glow{background:var(--grad);color:var(--white);box-shadow:var(--shadow-glow);}
+  .btn-outline{background:var(--white);color:var(--ink);border:1px solid var(--ink-10);box-shadow:var(--shadow-soft);}
+  .btn-outline:hover{border-color:rgba(10,10,11,.2);}
+  .btn-outline-dark{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.2);}
+  .btn-outline-dark:hover{background:rgba(255,255,255,.06);}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--ink-10);}
+  .btn-ghost:hover{border-color:var(--orange-300);background:var(--orange-50);}
+  .btn-sm{padding:12px 20px;font-size:14px;}
+  .btn-block{width:100%;}
+
+  /* ---------- nav ---------- */
+  .nav-outer{position:fixed;top:0;left:0;right:0;z-index:50;}
+  .nav-pad{padding:0 20px;max-width:1280px;margin:0 auto;}
+  .nav{
+    margin-top:16px;display:flex;align-items:center;justify-content:space-between;
+    border-radius:18px;border:1px solid var(--ink-05);
+    background:rgba(255,255,255,.72);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+    box-shadow:var(--shadow-soft);padding:11px 18px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;}
+  .brand-mark{
+    display:flex;align-items:center;justify-content:center;width:36px;height:36px;
+    border-radius:11px;background:var(--grad);color:var(--white);font-size:18px;box-shadow:var(--shadow-soft);
+  }
+  .brand-name{font-size:13.5px;font-weight:800;letter-spacing:-.01em;line-height:1.1;color:var(--ink);}
+  .brand-sub{font-size:10px;font-weight:500;color:var(--ink-40);letter-spacing:.02em;}
+  .brand-sub b{color:var(--orange-600);font-weight:700;}
+  .nav-links{display:flex;align-items:center;gap:32px;font-size:13.5px;font-weight:500;color:var(--ink-70);}
+  .nav-link{position:relative;padding-bottom:4px;}
+  .nav-link::after{content:'';position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--orange-500);transition:width .3s ease;}
+  .nav-link:hover::after{width:100%;}
+  .nav-cta{display:none;}
+  .menu-btn{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:11px;border:1px solid var(--ink-10);background:transparent;color:var(--ink);}
+  .mobile-menu{display:none;margin-top:8px;border-radius:18px;border:1px solid var(--ink-05);background:var(--white);box-shadow:var(--shadow-lg);padding:18px 20px;flex-direction:column;gap:16px;font-size:14.5px;font-weight:500;color:var(--ink-70);}
+  .mobile-menu.open{display:flex;}
+  .mobile-menu a.btn{margin-top:4px;}
+
+  @media(min-width:900px){
+    .nav-links{display:flex;}
+    .nav-cta{display:inline-flex;}
+    .menu-btn{display:none;}
+  }
+  @media(max-width:899px){
+    .nav-links{display:none;}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;padding:176px 0 120px;}
+  .hero-checker{position:absolute;inset:0;
+    background-image:linear-gradient(45deg, rgba(10,10,11,.045) 25%, transparent 25%, transparent 75%, rgba(10,10,11,.045) 75%),
+                      linear-gradient(45deg, rgba(10,10,11,.045) 25%, transparent 25%, transparent 75%, rgba(10,10,11,.045) 75%);
+    background-size:34px 34px;background-position:0 0, 17px 17px;
+    -webkit-mask-image:radial-gradient(ellipse 60% 50% at 50% 0%, black, transparent);
+    mask-image:radial-gradient(ellipse 60% 50% at 50% 0%, black, transparent);
+  }
+  .blob{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;}
+  .blob-1{top:-160px;right:-160px;width:520px;height:520px;background:rgba(255,200,163,.4);}
+  .blob-2{top:160px;left:-160px;width:420px;height:420px;background:rgba(255,228,209,.6);}
+  .hero-grid{position:relative;display:grid;gap:56px;align-items:center;}
+  @media(min-width:1024px){.hero-grid{grid-template-columns:1fr 1fr;}}
+
+  .pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;border:1px solid var(--orange-200);background:var(--orange-50);padding:7px 15px;font-size:12px;font-weight:700;color:var(--orange-700);}
+  .pill-dot{width:6px;height:6px;border-radius:50%;background:var(--orange-500);animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.4;}}
+
+  .h1{margin:22px 0 0;font-size:42px;line-height:1.1;font-weight:800;letter-spacing:-.02em;color:var(--ink);}
+  @media(min-width:640px){.h1{font-size:58px;line-height:1.06;}}
+
+  .hero-actions{margin-top:36px;display:flex;flex-direction:column;gap:14px;}
+  @media(min-width:640px){.hero-actions{flex-direction:row;}}
+
+  .stat-row{margin-top:48px;display:flex;align-items:center;gap:28px;}
+  .stat-num{margin:0;font-size:24px;font-weight:800;color:var(--ink);}
+  .stat-label{margin:4px 0 0;font-size:12px;color:var(--ink-45);font-weight:500;}
+  .stat-div{width:1px;height:36px;background:var(--ink-10);}
+
+  /* phone mockup */
+  .phone-col{position:relative;display:flex;justify-content:center;}
+  @media(min-width:1024px){.phone-col{justify-content:flex-end;}}
+  .phone{position:relative;width:290px;animation:floaty 6s ease-in-out infinite;}
+  @keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+  .phone-frame{border-radius:40px;border:10px solid var(--ink);background:var(--ink);box-shadow:var(--shadow-lg);overflow:hidden;}
+  .phone-screen{background:var(--white);border-radius:30px;overflow:hidden;}
+  .phone-header{background:var(--grad);padding:20px 16px 32px;position:relative;}
+  .phone-avatar{width:44px;height:44px;border-radius:50%;background:var(--white);display:flex;align-items:center;justify-content:center;font-size:20px;}
+  .phone-header-row{display:flex;align-items:center;gap:10px;}
+  .phone-name{margin:0;color:var(--white);font-size:13px;font-weight:700;}
+  .phone-loc{margin:0;color:rgba(255,255,255,.7);font-size:10px;}
+  .phone-stats{margin-top:16px;display:flex;gap:16px;color:var(--white);font-size:11px;font-weight:600;}
+  .phone-stats span span{font-weight:400;color:rgba(255,255,255,.7);}
+  .phone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:3px;background:var(--ink-05);}
+  .phone-cell{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:22px;}
+  .float-card{position:absolute;border-radius:16px;background:var(--white);box-shadow:var(--shadow-lg);border:1px solid var(--ink-05);padding:12px 16px;display:none;}
+  @media(min-width:640px){.float-card{display:block;}}
+  .float-card-1{left:-56px;top:196px;}
+  .float-card-2{right:-24px;bottom:40px;}
+  .float-card p{margin:0;}
+  .float-label{font-size:11px;color:var(--ink-40);font-weight:500;}
+  .float-value{font-size:18px;font-weight:800;margin-top:2px;}
+
+  /* ---------- trust strip ---------- */
+  .trust{border-top:1px solid var(--ink-05);border-bottom:1px solid var(--ink-05);background:var(--white);}
+  .trust-row{padding:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 40px;font-size:12px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-40);}
+  .trust-dot{width:4px;height:4px;border-radius:50%;background:var(--ink-10);}
+
+  /* ---------- cards / grid ---------- */
+  .grid-4{margin-top:64px;display:grid;gap:20px;}
+  @media(min-width:640px){.grid-4{grid-template-columns:1fr 1fr;}}
+  @media(min-width:1024px){.grid-4{grid-template-columns:repeat(4,1fr);}}
+
+  .card{
+    border-radius:20px;background:var(--white);border:1px solid var(--ink-05);padding:26px;box-shadow:var(--shadow-soft);
+    transition:transform .45s var(--ease), box-shadow .45s var(--ease);
+  }
+  .card:hover{transform:translateY(-6px);}
+  .card-icon{width:44px;height:44px;border-radius:13px;background:var(--orange-50);color:var(--orange-600);display:flex;align-items:center;justify-content:center;}
+  .card h3{margin:16px 0 0;font-size:16px;font-weight:700;color:var(--ink);}
+  .card p{margin:8px 0 0;font-size:13.5px;color:var(--ink-55);line-height:1.6;}
+
+  .card-dark{
+    border-radius:20px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);padding:26px;backdrop-filter:blur(6px);
+    transition:transform .45s var(--ease);
+  }
+  .card-dark:hover{transform:translateY(-6px);}
+  .card-dark-icon{width:44px;height:44px;border-radius:13px;background:var(--grad);color:var(--white);display:flex;align-items:center;justify-content:center;}
+  .card-dark h3{margin:16px 0 0;font-size:16px;font-weight:700;color:var(--white);}
+  .card-dark p{margin:8px 0 0;font-size:13.5px;color:rgba(255,255,255,.5);line-height:1.6;}
+
+  .icon{width:20px;height:20px;}
+
+  /* ---------- solucion (dark) ---------- */
+  .dark-section{position:relative;overflow:hidden;background:var(--ink);}
+  .dark-checker{position:absolute;inset:0;opacity:.4;
+    background-image:linear-gradient(45deg, rgba(255,255,255,.055) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.055) 75%),
+                      linear-gradient(45deg, rgba(255,255,255,.055) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.055) 75%);
+    background-size:34px 34px;background-position:0 0, 17px 17px;
+  }
+  .dark-glow{position:absolute;top:0;left:50%;transform:translateX(-50%);width:700px;height:300px;background:rgba(233,68,11,.2);filter:blur(70px);border-radius:50%;}
+  .dark-inner{position:relative;}
+
+  /* ---------- pricing ---------- */
+  .pricing-grid{margin-top:64px;display:grid;gap:24px;align-items:stretch;}
+  @media(min-width:1024px){.pricing-grid{grid-template-columns:repeat(3,1fr);}}
+  .price-card{display:flex;flex-direction:column;border-radius:26px;background:var(--white);border:1px solid var(--ink-08);padding:34px;box-shadow:var(--shadow-soft);transition:transform .45s var(--ease);}
+  .price-card:hover{transform:translateY(-6px);}
+  .price-card-featured{position:relative;background:var(--ink);border-color:var(--ink);box-shadow:var(--shadow-glow);}
+  @media(min-width:1024px){.price-card-featured{transform:translateY(-16px);}
+    .price-card-featured:hover{transform:translateY(-22px);}}
+  .price-badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);border-radius:999px;background:var(--grad);color:var(--white);font-size:11px;font-weight:800;letter-spacing:.03em;padding:7px 16px;box-shadow:var(--shadow-soft);animation:floaty 6s ease-in-out infinite;}
+  .price-plan{font-size:12px;font-weight:700;color:var(--orange-600);text-transform:uppercase;letter-spacing:.05em;}
+  .price-plan-dark{font-size:12px;font-weight:700;color:var(--orange-400);text-transform:uppercase;letter-spacing:.05em;}
+  .price-amount{margin-top:12px;display:flex;align-items:flex-end;gap:6px;}
+  .price-amount .num{font-size:38px;font-weight:800;color:var(--ink);}
+  .price-amount .num-w{font-size:38px;font-weight:800;color:var(--white);}
+  .price-amount .per{font-size:14px;font-weight:500;color:var(--ink-40);padding-bottom:5px;}
+  .price-amount .per-w{font-size:14px;font-weight:500;color:rgba(255,255,255,.4);padding-bottom:5px;}
+  .price-desc{margin:8px 0 0;font-size:13px;color:var(--ink-45);}
+  .price-desc-w{margin:8px 0 0;font-size:13px;color:rgba(255,255,255,.45);}
+  .price-list{margin-top:26px;flex:1;display:flex;flex-direction:column;gap:14px;font-size:14px;color:var(--ink-70);}
+  .price-list-w{margin-top:26px;flex:1;display:flex;flex-direction:column;gap:14px;font-size:14px;color:rgba(255,255,255,.75);}
+  .price-list li, .price-list-w li{display:flex;gap:10px;align-items:flex-start;}
+  .check{width:20px;height:20px;flex:none;color:var(--orange-500);}
+  .check-w{width:20px;height:20px;flex:none;color:var(--orange-400);}
+  .price-list strong, .price-list-w strong{color:var(--ink);}
+  .price-list-w strong{color:var(--white);}
+  .price-note{margin-top:32px;text-align:center;font-size:13px;color:var(--ink-40);}
+
+  /* ---------- before/after ---------- */
+  .slider-wrap{position:relative;overflow:hidden;border-radius:24px;box-shadow:var(--shadow-lg);border:1px solid var(--ink-05);margin-top:56px;}
+  .slider-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--ink-10);}
+  .slider-cell{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:30px;}
+  .slider-after{position:absolute;inset:0;clip-path:inset(0 0 0 50%);}
+  .slider-after .slider-grid{height:100%;}
+  .tag{position:absolute;top:16px;border-radius:999px;font-size:11px;font-weight:800;padding:6px 13px;}
+  .tag-before{left:16px;background:rgba(0,0,0,.6);color:var(--white);backdrop-filter:blur(4px);}
+  .tag-after{right:16px;background:var(--grad);color:var(--white);}
+  .slider-handle{position:absolute;top:0;bottom:0;width:3px;background:var(--white);left:50%;transform:translateX(-50%);box-shadow:0 0 0 4px rgba(255,255,255,.25);pointer-events:none;}
+  .slider-handle::after{content:'\2194';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;background:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--ink);box-shadow:0 8px 20px rgba(0,0,0,.25);}
+  .slider-range{position:absolute;left:7.5%;right:7.5%;bottom:14px;width:85%;accent-color:var(--orange-500);}
+
+  .compare-grid{margin-top:48px;display:grid;gap:20px;}
+  @media(min-width:640px){.compare-grid{grid-template-columns:repeat(3,1fr);}}
+  .compare-box{border-radius:18px;padding:20px;text-align:center;background:var(--paper-2);border:1px solid var(--ink-05);}
+  .compare-box.after{background:var(--orange-50);border-color:var(--orange-200);}
+  .compare-tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-40);}
+  .compare-box.after .compare-tag{color:var(--orange-600);}
+  .compare-title{margin:6px 0 0;font-weight:600;color:var(--ink);}
+
+  /* ---------- proceso ---------- */
+  .steps{margin-top:64px;position:relative;display:grid;gap:32px;}
+  @media(min-width:640px){.steps{grid-template-columns:1fr 1fr;}}
+  @media(min-width:1024px){.steps{grid-template-columns:repeat(4,1fr);}}
+  .steps-line{display:none;}
+  @media(min-width:1024px){.steps-line{display:block;position:absolute;top:24px;left:12%;right:12%;height:1px;background:linear-gradient(90deg, var(--orange-200), var(--orange-400), var(--orange-200));}}
+  .step-num{position:relative;z-index:1;width:48px;height:48px;border-radius:15px;background:var(--grad);color:var(--white);display:flex;align-items:center;justify-content:center;font-weight:800;box-shadow:var(--shadow-soft);}
+  .steps h3{margin:20px 0 0;font-weight:700;color:var(--ink);font-size:15.5px;}
+  .steps p{margin:8px 0 0;font-size:13.5px;color:var(--ink-55);line-height:1.6;}
+
+  /* ---------- testimonios ---------- */
+  .testi-section{background:var(--paper-2);border-top:1px solid var(--ink-05);border-bottom:1px solid var(--ink-05);}
+  .testi-grid{margin-top:64px;display:grid;gap:22px;}
+  @media(min-width:640px){.testi-grid{grid-template-columns:1fr 1fr;}}
+  @media(min-width:1024px){.testi-grid{grid-template-columns:repeat(3,1fr);}}
+  .testi-card{border-radius:20px;background:var(--white);border:1px solid var(--ink-05);padding:28px;box-shadow:var(--shadow-soft);transition:transform .45s var(--ease);}
+  .testi-card:hover{transform:translateY(-6px);}
+  .stars{color:var(--orange-500);font-size:14px;letter-spacing:2px;}
+  .testi-card p{margin:16px 0 0;font-size:14.5px;color:var(--ink-70);line-height:1.6;}
+  .testi-name{margin:20px 0 0;font-size:13px;font-weight:700;color:var(--ink);}
+  .testi-loc{margin:2px 0 0;font-size:12px;color:var(--ink-40);}
+
+  /* ---------- faq ---------- */
+  .faq-list{margin-top:56px;display:flex;flex-direction:column;gap:14px;}
+  .faq-item{border-radius:18px;background:var(--white);border:1px solid var(--ink-08);box-shadow:var(--shadow-soft);overflow:hidden;}
+  .faq-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;background:none;border:none;padding:20px 24px;}
+  .faq-toggle span:first-child{font-weight:600;color:var(--ink);font-size:15px;}
+  .faq-icon{flex:none;color:var(--orange-500);font-size:22px;line-height:1;transition:transform .35s ease;}
+  .faq-item.open .faq-icon{transform:rotate(45deg);}
+  .faq-panel{max-height:0;overflow:hidden;transition:max-height .45s var(--ease);}
+  .faq-item.open .faq-panel{max-height:400px;}
+  .faq-panel p{margin:0;padding:0 24px 20px;font-size:14px;color:var(--ink-55);line-height:1.65;}
+
+  /* ---------- cta final ---------- */
+  .cta-final{position:relative;overflow:hidden;background:var(--ink);padding:112px 0;}
+  .cta-glow{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;background:rgba(233,68,11,.25);filter:blur(70px);border-radius:50%;}
+  .cta-icon{display:inline-flex;height:56px;width:56px;align-items:center;justify-content:center;border-radius:18px;background:var(--grad);font-size:26px;box-shadow:var(--shadow-glow);margin-bottom:22px;}
+  .cta-h2{font-size:34px;font-weight:800;letter-spacing:-.02em;color:var(--white);line-height:1.15;margin:0;}
+  @media(min-width:640px){.cta-h2{font-size:48px;}}
+  .cta-actions{margin-top:40px;display:flex;flex-direction:column;gap:14px;justify-content:center;}
+  @media(min-width:640px){.cta-actions{flex-direction:row;}}
+  .cta-fine{margin-top:30px;font-size:13px;color:rgba(255,255,255,.35);}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink);border-top:1px solid rgba(255,255,255,.1);padding:44px 0;}
+  .foot-row{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:22px;text-align:center;}
+  @media(min-width:640px){.foot-row{flex-direction:row;text-align:left;}}
+  .foot-brand{display:flex;align-items:center;gap:10px;}
+  .foot-name{margin:0;color:var(--white);font-weight:800;font-size:13.5px;}
+  .foot-sub{margin:0;color:rgba(255,255,255,.35);font-size:11px;}
+  .foot-sub b{color:var(--orange-400);font-weight:700;}
+  .foot-links{display:flex;align-items:center;gap:26px;font-size:13px;color:rgba(255,255,255,.45);font-weight:500;}
+  .foot-links a:hover{color:var(--white);}
+  .foot-copy{font-size:12px;color:rgba(255,255,255,.3);}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease), transform .7s var(--ease);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+  .r1{transition-delay:.05s;}.r2{transition-delay:.15s;}.r3{transition-delay:.25s;}.r4{transition-delay:.35s;}
+
+  .mono{font-variant-numeric:tabular-nums;letter-spacing:.02em;}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav-outer" id="top">
+  <div class="nav-pad">
+    <nav class="nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark">🍔</span>
+        <span>
+          <span class="brand-name" style="display:block;">CHIDO'S BURGERS</span>
+          <span class="brand-sub">propuesta × <b>Aless.IA</b></span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#problemas" class="nav-link">Problemas</a>
+        <a href="#solucion" class="nav-link">Solución</a>
+        <a href="#paquetes" class="nav-link">Paquetes</a>
+        <a href="#proceso" class="nav-link">Proceso</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </div>
+
+      <a href="https://wa.me/526861231848?text=Hola%20Aless.IA%2C%20quiero%20saber%20m%C3%A1s%20sobre%20la%20propuesta%20para%20Chido%27s%20Burgers" target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-cta">
+        Agenda tu diagnóstico
+        <svg class="icon" style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#problemas" class="mobile-link">Problemas</a>
+      <a href="#solucion" class="mobile-link">Solución</a>
+      <a href="#paquetes" class="mobile-link">Paquetes</a>
+      <a href="#proceso" class="mobile-link">Proceso</a>
+      <a href="#testimonios" class="mobile-link">Testimonios</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href="https://wa.me/526861231848" target="_blank" rel="noopener" class="btn btn-primary btn-block">Agenda tu diagnóstico</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-checker"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div class="wrap hero-grid">
+    <div class="reveal in">
+      <span class="pill"><span class="pill-dot"></span>Propuesta de Marketing Digital · Aless.IA</span>
+
+      <h1 class="h1">Chido's Burgers merece<br>verse tan <span class="grad-text">chido</span> en redes<br>como sabe en la mesa.</h1>
+
+      <p class="lead" style="margin-left:0;max-width:480px;">Diseñamos y administramos tu presencia digital completa —publicaciones, menú QR y perfiles profesionales— para que cada persona que busque hamburguesas cerca te encuentre a ti primero.</p>
+
+      <div class="hero-actions">
+        <a href="#paquetes" class="btn btn-glow">
+          Ver paquetes y precios
+          <svg class="icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+        <a href="https://wa.me/526861231848?text=Hola%20Aless.IA%2C%20quiero%20hablar%20sobre%20la%20propuesta%20para%20Chido%27s%20Burgers" target="_blank" rel="noopener" class="btn btn-outline">
+          Hablar por WhatsApp
+        </a>
+      </div>
+
+      <div class="stat-row">
+        <div><p class="stat-num mono">+150%</p><p class="stat-label">alcance promedio esperado</p></div>
+        <div class="stat-div"></div>
+        <div><p class="stat-num mono">24-48h</p><p class="stat-label">apertura de tus perfiles</p></div>
+        <div class="stat-div"></div>
+        <div><p class="stat-num mono">100%</p><p class="stat-label">identidad Chido's Burgers</p></div>
+      </div>
+    </div>
+
+    <div class="phone-col reveal r2 in">
+      <div class="phone">
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <div class="phone-header">
+              <div class="phone-header-row">
+                <div class="phone-avatar">🍔</div>
+                <div>
+                  <p class="phone-name">chidos.burgers</p>
+                  <p class="phone-loc">Mexicali, B.C. · Restaurante</p>
+                </div>
+              </div>
+              <div class="phone-stats">
+                <span>312 <span>publicaciones</span></span>
+                <span>4,820 <span>seguidores</span></span>
+              </div>
+            </div>
+            <div class="phone-grid">
+              <div class="phone-cell" style="background:linear-gradient(135deg,#FFA466,#F0530A);">🍔</div>
+              <div class="phone-cell" style="background:linear-gradient(135deg,#0A0A0B,#333);">🍟</div>
+              <div class="phone-cell" style="background:linear-gradient(135deg,#FFC8A3,#FF8A3D);">🌶️</div>
+              <div class="phone-cell" style="background:linear-gradient(135deg,#222,#0A0A0B);">🥤</div>
+              <div class="phone-cell" style="background:linear-gradient(135deg,#FF8A3D,#C4400A);">🍗</div>
+              <div class="phone-cell" style="background:linear-gradient(135deg,#FFE4D1,#FFA466);">🧀</div>
+            </div>
+          </div>
+        </div>
+        <div class="float-card float-card-1">
+          <p class="float-label">Nuevos pedidos vía IG</p>
+          <p class="float-value" style="color:var(--orange-600);">↑ 38%</p>
+        </div>
+        <div class="float-card float-card-2">
+          <p class="float-label">Menú QR</p>
+          <p class="float-value">📱 Activo</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<div class="trust">
+  <div class="wrap trust-row">
+    <span>Branding con identidad propia</span><span class="trust-dot"></span>
+    <span>Contenido profesional</span><span class="trust-dot"></span>
+    <span>Estrategia mensual</span><span class="trust-dot"></span>
+    <span>Menú digital QR</span><span class="trust-dot"></span>
+    <span>Soporte directo</span>
+  </div>
+</div>
+
+<!-- ================= 2. PROBLEMAS ================= -->
+<section id="problemas" class="section">
+  <div class="wrap">
+    <div class="reveal wrap-narrow center" style="padding:0;">
+      <p class="eyebrow">El problema</p>
+      <h2 class="h2">Tu comida es increíble.<br>Tu presencia digital, no tanto.</h2>
+      <p class="lead">Todos los días, personas cerca de Chido's Burgers buscan dónde comer en Instagram y Facebook antes de decidir. Si no apareces con buena imagen, ese cliente se va con la competencia.</p>
+    </div>
+
+    <div class="grid-4">
+      <div class="card reveal r1">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.5 10.5a3 3 0 104.24 4.24M9.5 4.06A9 9 0 0121 12c0 1-.14 1.97-.4 2.88M6.1 6.1A8.96 8.96 0 003 12c0 4.97 4.03 9 9 9 1.85 0 3.57-.56 5-1.52"/></svg></div>
+        <h3>Redes abandonadas</h3>
+        <p>Sin publicaciones constantes, tus clientes olvidan que existes y dejan de interactuar contigo.</p>
+      </div>
+      <div class="card reveal r2">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4-4 4M21 7H9M7 21l-4-4 4-4M3 17h12"/></svg></div>
+        <h3>La competencia se adelanta</h3>
+        <p>Restaurantes con mejor imagen digital se quedan con los clientes que deberían ser tuyos.</p>
+      </div>
+      <div class="card reveal r3">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <h3>No te encuentran</h3>
+        <p>Si tus perfiles no están optimizados, apareces abajo (o no apareces) cuando alguien busca "burgers cerca de mí".</p>
+      </div>
+      <div class="card reveal r4">
+        <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3>Menú poco accesible</h3>
+        <p>Sin un menú digital rápido de consultar, generas fricción y pierdes ventas por indecisión.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. NUESTRA SOLUCIÓN ================= -->
+<section id="solucion" class="section dark-section">
+  <div class="dark-checker"></div>
+  <div class="dark-glow"></div>
+
+  <div class="wrap dark-inner">
+    <div class="reveal wrap-narrow center" style="padding:0;">
+      <p class="eyebrow-dark">Nuestra solución</p>
+      <h2 class="h2-white">Todo lo que necesitas para dominar tus redes, en un solo lugar</h2>
+      <p class="lead-white">Aless.IA se encarga de tu estrategia digital de principio a fin, con una identidad visual diseñada específicamente para Chido's Burgers.</p>
+    </div>
+
+    <div class="grid-4">
+      <div class="card-dark reveal r1">
+        <div class="card-dark-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+        <h3>Contenido con identidad</h3>
+        <p>Publicaciones diseñadas con los colores, tono y personalidad de Chido's Burgers.</p>
+      </div>
+      <div class="card-dark reveal r2">
+        <div class="card-dark-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Estrategia y calendario</h3>
+        <p>Planeamos qué, cuándo y cómo publicar para maximizar alcance e interacción.</p>
+      </div>
+      <div class="card-dark reveal r3">
+        <div class="card-dark-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="5" height="5"/><rect x="14" y="5" width="5" height="5"/><rect x="5" y="14" width="5" height="5"/><path d="M14 14h2v2h-2zM19 14v2M17 19h2M14 19v.01"/></svg></div>
+        <h3>Menú digital QR</h3>
+        <p>Tus clientes escanean y ven tu menú al instante, siempre actualizado.</p>
+      </div>
+      <div class="card-dark reveal r4">
+        <div class="card-dark-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 5.5L20 9l-4.4 3.8L17 19l-5-3.2L7 19l1.4-6.2L4 9l5.6-1.5z"/></svg></div>
+        <h3>Perfiles profesionales</h3>
+        <p>Abrimos y optimizamos tu Facebook e Instagram desde cero, listos para vender.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. PAQUETES ================= -->
+<section id="paquetes" class="section">
+  <div class="wrap">
+    <div class="reveal wrap-narrow center" style="padding:0;">
+      <p class="eyebrow">Paquetes</p>
+      <h2 class="h2">Elige el plan a la medida de Chido's Burgers</h2>
+      <p class="lead">Todos los paquetes incluyen la apertura profesional de tus páginas de Facebook e Instagram. Sin permanencia forzosa, sin letras chiquitas.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- Paquete 1 -->
+      <div class="price-card reveal r1">
+        <p class="price-plan">Arranque</p>
+        <div class="price-amount"><span class="num mono">$1,500</span><span class="per">MXN / mes</span></div>
+        <p class="price-desc">Ideal para empezar a construir presencia.</p>
+        <ul class="price-list">
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>10 publicaciones</strong> al mes</span></li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Apertura de Facebook e Instagram</span></li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Diseño con identidad de marca</span></li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Atención directa por WhatsApp</span></li>
+        </ul>
+        <a href="https://wa.me/526861231848?text=Hola%20Aless.IA%2C%20me%20interesa%20el%20paquete%20Arranque%20(%241%2C500)%20para%20Chido%27s%20Burgers" target="_blank" rel="noopener" class="btn btn-ghost" style="margin-top:30px;">Quiero este paquete</a>
+      </div>
+
+      <!-- Paquete 2 -->
+      <div class="price-card price-card-featured reveal r2">
+        <span class="price-badge">MÁS POPULAR</span>
+        <p class="price-plan-dark">Crecimiento</p>
+        <div class="price-amount"><span class="num-w mono">$2,000</span><span class="per-w">MXN / mes</span></div>
+        <p class="price-desc-w">El equilibrio perfecto entre volumen y presencia.</p>
+        <ul class="price-list-w">
+          <li><svg class="check-w" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>16 publicaciones</strong> al mes</span></li>
+          <li><svg class="check-w" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Apertura de Facebook e Instagram</span></li>
+          <li><svg class="check-w" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Todo lo del paquete Arranque</span></li>
+          <li><svg class="check-w" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Reporte mensual de resultados</span></li>
+          <li><svg class="check-w" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Calendario de contenido mensual</span></li>
+        </ul>
+        <a href="https://wa.me/526861231848?text=Hola%20Aless.IA%2C%20me%20interesa%20el%20paquete%20Crecimiento%20(%242%2C000)%20para%20Chido%27s%20Burgers" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:30px;">Quiero este paquete</a>
+      </div>
+
+      <!-- Paquete 3 -->
+      <div class="price-card reveal r3">
+        <p class="price-plan">Premium · Menú QR</p>
+        <div class="price-amount"><span class="num mono">$3,000</span><span class="per">MXN / mes</span></div>
+        <p class="price-desc">La experiencia digital completa para Chido's.</p>
+        <ul class="price-list">
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>24 publicaciones</strong> al mes</span></li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Menú digital con código QR</strong></span></li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Apertura de Facebook e Instagram</span></li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Todo lo del paquete Crecimiento</span></li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Soporte y prioridad de atención</span></li>
+        </ul>
+        <a href="https://wa.me/526861231848?text=Hola%20Aless.IA%2C%20me%20interesa%20el%20paquete%20Premium%20(%243%2C000)%20con%20Men%C3%BA%20QR%20para%20Chido%27s%20Burgers" target="_blank" rel="noopener" class="btn btn-ghost" style="margin-top:30px;">Quiero este paquete</a>
+      </div>
+    </div>
+
+    <p class="price-note reveal">Precios en pesos mexicanos (MXN). Pago mensual, sin contrato forzoso de permanencia.</p>
+  </div>
+</section>
+
+<!-- ================= 5. ANTES Y DESPUÉS ================= -->
+<section id="antes-despues" class="section testi-section">
+  <div class="wrap-mid">
+    <div class="reveal wrap-narrow center" style="padding:0;margin:0 auto;">
+      <p class="eyebrow">Antes y después</p>
+      <h2 class="h2">La diferencia se nota a simple vista</h2>
+      <p class="lead">Desliza para comparar una presencia digital abandonada contra una gestionada por Aless.IA.</p>
+    </div>
+
+    <div class="slider-wrap reveal r2">
+      <div class="slider-grid">
+        <div class="slider-cell" style="background:linear-gradient(135deg,#c9c9c9,#a3a3a3);filter:grayscale(1);">🍔</div>
+        <div class="slider-cell" style="background:linear-gradient(135deg,#a3a3a3,#8a8a8a);filter:grayscale(1);">📷</div>
+        <div class="slider-cell" style="background:linear-gradient(135deg,#c9c9c9,#a3a3a3);filter:grayscale(1);">🍟</div>
+        <div class="slider-cell" style="background:linear-gradient(135deg,#a3a3a3,#8a8a8a);filter:grayscale(1);">📷</div>
+        <div class="slider-cell" style="background:linear-gradient(135deg,#c9c9c9,#a3a3a3);filter:grayscale(1);">🥤</div>
+        <div class="slider-cell" style="background:linear-gradient(135deg,#a3a3a3,#8a8a8a);filter:grayscale(1);">📷</div>
+      </div>
+      <span class="tag tag-before">ANTES</span>
+
+      <div class="slider-after" id="sliderAfter">
+        <div class="slider-grid">
+          <div class="slider-cell" style="background:linear-gradient(135deg,#FFA466,#F0530A);">🍔</div>
+          <div class="slider-cell" style="background:linear-gradient(135deg,#0A0A0B,#333);">🍟</div>
+          <div class="slider-cell" style="background:linear-gradient(135deg,#FFC8A3,#FF8A3D);">🥤</div>
+          <div class="slider-cell" style="background:linear-gradient(135deg,#222,#0A0A0B);">🧀</div>
+          <div class="slider-cell" style="background:linear-gradient(135deg,#FF8A3D,#C4400A);">🍗</div>
+          <div class="slider-cell" style="background:linear-gradient(135deg,#FFE4D1,#FFA466);">📱</div>
+        </div>
+        <span class="tag tag-after">DESPUÉS</span>
+      </div>
+
+      <div class="slider-handle" id="sliderHandle"></div>
+      <input type="range" min="0" max="100" value="50" class="slider-range" id="sliderRange">
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-box reveal r1"><p class="compare-tag">Antes</p><p class="compare-title">Feed inconsistente, sin estrategia</p></div>
+      <div class="compare-box reveal r2"><p class="compare-tag">Antes</p><p class="compare-title">Menú solo disponible en físico</p></div>
+      <div class="compare-box after reveal r3"><p class="compare-tag">Después</p><p class="compare-title">Identidad clara y feed profesional</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. CÓMO TRABAJAMOS ================= -->
+<section id="proceso" class="section">
+  <div class="wrap">
+    <div class="reveal wrap-narrow center" style="padding:0;">
+      <p class="eyebrow">Cómo trabajamos</p>
+      <h2 class="h2">Un proceso simple, sin complicaciones</h2>
+      <p class="lead">Desde el primer contacto hasta tu primer reporte de resultados, te acompañamos en cada paso.</p>
+    </div>
+
+    <div class="steps">
+      <div class="steps-line"></div>
+      <div class="reveal r1"><div class="step-num">01</div><h3>Diagnóstico y branding</h3><p>Analizamos tu marca y definimos la identidad visual de Chido's Burgers en redes.</p></div>
+      <div class="reveal r2"><div class="step-num">02</div><h3>Apertura de perfiles</h3><p>Configuramos Facebook e Instagram de forma profesional, listos para vender.</p></div>
+      <div class="reveal r3"><div class="step-num">03</div><h3>Producción y publicación</h3><p>Diseñamos y publicamos tu contenido según el calendario mensual acordado.</p></div>
+      <div class="reveal r4"><div class="step-num">04</div><h3>Seguimiento y ajuste</h3><p>Revisamos resultados cada mes y ajustamos la estrategia para seguir creciendo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7. TESTIMONIOS ================= -->
+<!-- Nota para Alessandra: reemplaza estos testimonios ilustrativos por citas reales de clientes en cuanto las tengas. -->
+<section id="testimonios" class="section testi-section">
+  <div class="wrap">
+    <div class="reveal wrap-narrow center" style="padding:0;margin:0 auto;">
+      <p class="eyebrow">Testimonios</p>
+      <h2 class="h2">Negocios de comida que ya confían en este modelo</h2>
+      <p class="lead">Así describen dueños de restaurantes locales el trabajo de gestión de redes y menú digital como el que proponemos para Chido's Burgers.</p>
+    </div>
+
+    <div class="testi-grid">
+      <div class="testi-card reveal r1">
+        <div class="stars">★★★★★</div>
+        <p>"Desde que profesionalizamos nuestras redes, la gente empezó a etiquetarnos y a preguntar directo por Instagram si tenemos mesa disponible."</p>
+        <p class="testi-name">Dueño de restaurante de mariscos</p>
+        <p class="testi-loc">Mexicali, B.C.</p>
+      </div>
+      <div class="testi-card reveal r2">
+        <div class="stars">★★★★★</div>
+        <p>"El menú con código QR fue lo que más agradecieron mis clientes: ya no batallan con el menú físico y nosotros lo actualizamos en minutos."</p>
+        <p class="testi-name">Encargada de taquería local</p>
+        <p class="testi-loc">Tijuana, B.C.</p>
+      </div>
+      <div class="testi-card reveal r3">
+        <div class="stars">★★★★★</div>
+        <p>"Antes publicábamos cuando se podía. Ahora hay calendario, hay diseño y se nota: más comentarios, más pedidos por WhatsApp."</p>
+        <p class="testi-name">Dueño de cafetería boutique</p>
+        <p class="testi-loc">Ensenada, B.C.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 8. FAQ ================= -->
+<section id="faq" class="section">
+  <div class="wrap-narrow">
+    <div class="reveal center">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2 class="h2">Todo lo que necesitas saber</h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item reveal r1">
+        <button class="faq-toggle"><span>¿Necesito tener ya creadas mis redes sociales?</span><span class="faq-icon">+</span></button>
+        <div class="faq-panel"><p>No. Los tres paquetes incluyen la apertura y configuración profesional de tu Facebook e Instagram desde cero.</p></div>
+      </div>
+      <div class="faq-item reveal r2">
+        <button class="faq-toggle"><span>¿De dónde salen las fotos de los platillos?</span><span class="faq-icon">+</span></button>
+        <div class="faq-panel"><p>Trabajamos con el material que ya tienes y lo potenciamos con diseño de marca; también podemos coordinar contigo una sesión de contenido para renovar tu material visual.</p></div>
+      </div>
+      <div class="faq-item reveal r3">
+        <button class="faq-toggle"><span>¿Puedo cambiar de paquete más adelante?</span><span class="faq-icon">+</span></button>
+        <div class="faq-panel"><p>Sí, puedes subir de paquete cuando quieras según las necesidades de Chido's Burgers, sin complicaciones.</p></div>
+      </div>
+      <div class="faq-item reveal r4">
+        <button class="faq-toggle"><span>¿Qué incluye exactamente el menú digital QR?</span><span class="faq-icon">+</span></button>
+        <div class="faq-panel"><p>Un código QR listo para colocar en mesas o entrada, que dirige a un menú digital de Chido's Burgers siempre actualizado, sin necesidad de reimprimir.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-toggle"><span>¿Cuánto tiempo toma ver resultados?</span><span class="faq-icon">+</span></button>
+        <div class="faq-panel"><p>Los primeros cambios en interacción suelen notarse en las primeras semanas; el crecimiento sostenido de alcance y seguidores se consolida mes con mes.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-toggle"><span>¿Cómo es el pago?</span><span class="faq-icon">+</span></button>
+        <div class="faq-panel"><p>Trabajamos con pago mensual y sin contrato forzoso de permanencia. Escríbenos por WhatsApp para confirmar el método de pago que mejor te acomode.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 9. CTA FINAL ================= -->
+<section class="cta-final">
+  <div class="dark-checker"></div>
+  <div class="cta-glow"></div>
+  <div class="wrap-narrow center" style="position:relative;">
+    <div class="reveal">
+      <span class="cta-icon">🍔</span>
+      <h2 class="cta-h2">¿Listo para que Chido's Burgers<br>se vea tan chido como sabe?</h2>
+      <p class="lead-white" style="max-width:520px;">Agenda tu diagnóstico gratuito con Aless.IA y arranquemos con tu presencia digital esta misma semana.</p>
+
+      <div class="cta-actions">
+        <a href="https://wa.me/526861231848?text=Hola%20Aless.IA%2C%20quiero%20contratar%20un%20paquete%20de%20marketing%20para%20Chido%27s%20Burgers" target="_blank" rel="noopener" class="btn btn-glow" style="padding:16px 30px;">
+          <svg class="icon" style="width:18px;height:18px;" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.61 1.44 5.12L2 22l5.13-1.5a9.9 9.9 0 004.91 1.28h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.05.89.9-2.99-.2-.31a8.19 8.19 0 01-1.27-4.48c0-4.55 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.16 8.16 0 012.42 5.83c0 4.56-3.7 8.21-8.39 8.21z"/></svg>
+          Escríbenos por WhatsApp
+        </a>
+        <a href="#paquetes" class="btn btn-outline-dark" style="padding:16px 30px;">Revisar paquetes de nuevo</a>
+      </div>
+
+      <p class="cta-fine">Sin compromiso · Respuesta el mismo día · Propuesta preparada por Aless.IA</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <span class="brand-mark">🍔</span>
+      <div>
+        <p class="foot-name">CHIDO'S BURGERS</p>
+        <p class="foot-sub">propuesta preparada por <b>Aless.IA</b></p>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="#paquetes">Paquetes</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://wa.me/526861231848" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="foot-copy">© 2026 Aless.IA · Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', function(){ mobileMenu.classList.toggle('open'); });
+  document.querySelectorAll('.mobile-link').forEach(function(a){
+    a.addEventListener('click', function(){ mobileMenu.classList.remove('open'); });
+  });
+
+  // Scroll reveal
+  var revealEls = document.querySelectorAll('.reveal');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(function(el){ io.observe(el); });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(el){ el.classList.remove('open'); });
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+
+  // Before/After slider
+  var sliderRange = document.getElementById('sliderRange');
+  var sliderAfter = document.getElementById('sliderAfter');
+  var sliderHandle = document.getElementById('sliderHandle');
+  function updateSlider(val){
+    sliderAfter.style.clipPath = 'inset(0 0 0 ' + val + '%)';
+    sliderHandle.style.left = val + '%';
+  }
+  sliderRange.addEventListener('input', function(e){ updateSlider(e.target.value); });
+  updateSlider(50);
+</script>
+
+</body>
+</html>
